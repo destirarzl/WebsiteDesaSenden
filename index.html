@@ -1,0 +1,184 @@
+<!DOCTYPE html> <!-- Menentukan bahwa ini adalah dokumen HTML5 -->
+
+<html lang="id"> <!-- Membuka halaman HTML dengan bahasa Indonesia -->
+<head> 
+
+    <meta charset="UTF-8"> <!-- Agar semua huruf dan simbol terbaca normal -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!-- Membuat tampilan website responsif di HP dan laptop -->
+
+    <title>Website Resmi Desa Senden - Beranda</title> 
+    <!-- Judul website yang tampil di tab browser -->
+
+    <link rel="stylesheet" href="style.css"> 
+    <!-- Menghubungkan file CSS utama -->
+
+    <style>
+        /* CSS khusus halaman index */
+
+        body {
+            display: none;
+            background: #ffffff;
+        }
+        /* Menyembunyikan halaman sementara saat website loading */
+
+        header {
+            position: relative;
+            overflow: hidden;
+            background: #008000;
+            min-height: 300px;
+        }
+        /* Mengatur tampilan bagian header/banner */
+
+        .header-banner {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+        }
+        /* Mengatur gambar banner agar penuh dan rapi */
+
+    </style>
+</head>
+
+<body> 
+
+    <script>
+        // Mengecek apakah pengunjung sudah pernah masuk website
+
+        if (!sessionStorage.getItem("sudah_masuk")) {
+
+            // Menampilkan popup selamat datang
+            alert("Selamat Datang di Website Resmi Desa Senden");
+
+            // Menyimpan data bahwa popup sudah pernah muncul
+            sessionStorage.setItem("sudah_masuk", "true");
+        }
+
+        // Menampilkan isi website
+        document.body.style.display = "block";
+
+        // Menampilkan pesan di console browser
+        console.log("Website berjalan dengan baik");
+    </script>
+
+    <header> 
+
+        <!-- Banner gambar desa -->
+        <img src="assets/Gambar/WhatsApp Image 2026-05-25 at 10.36.08.jpeg" 
+        alt="Banner Desa Senden" 
+        class="header-banner">
+
+        <div class="header-container"> 
+
+            <!-- Judul utama website -->
+            <h1>Website Resmi Desa Senden</h1> 
+
+            <!-- Deskripsi lokasi desa -->
+            <p>Kecamatan Ngawen, Kabupaten Klaten, Jawa Tengah</p> 
+
+        </div>
+    </header>
+
+    <!-- Menu navigasi website -->
+    <nav id="navbar"> 
+
+        <a href="index.html" class="active">Home</a> 
+        <a href="kategori.html">Kategori Lomba</a> 
+        <a href="jalan-sehat.html">Kategori Jalan Sehat</a> 
+        <a href="galeri.html">Galeri Foto</a> 
+        <a href="unduhan.html">Unduhan</a> 
+        <a href="kontak.html">Info Panitia</a> 
+
+    </nav>
+
+    <!-- Bagian isi halaman -->
+    <section class="page-section">
+
+        <div class="container">
+
+            <!-- Profil desa -->
+            <div class="deskripsi-box">
+
+                <h2 style="text-align: center;">Profil Desa Senden</h2>
+
+                <div class="line"></div>
+
+                <!-- Penjelasan tentang desa -->
+                <p>
+                    Selamat datang di portal informasi resmi Desa Senden.
+                </p>
+
+            </div>
+
+            <!-- Bagian visi dan misi -->
+            <div class="visi-misi-section">
+
+                <h2 style="text-align: center;">Visi & Misi</h2>
+
+                <div class="line"></div>
+
+                <!-- Bagian visi -->
+                <div class="visi-box">
+
+                    <h4>VISI</h4>
+
+                    <p class="visi-text">
+                        "NGUPOYO BARENG WARGO SUPOYO DESO BISO TUMOTO."
+                    </p>
+
+                </div>
+
+                <!-- Bagian misi -->
+                <div class="misi-box">
+
+                    <h4>MISI</h4>
+
+                    <!-- List misi desa -->
+                    <ol class="misi-list">
+
+                        <li>Mewujudkan keamanan desa.</li>
+                        <li>Meningkatkan kesehatan dan kebersihan.</li>
+                        <li>Meningkatkan tata kelola pemerintah desa.</li>
+
+                    </ol>
+
+                </div>
+            </div>
+
+            <!-- Kotak event -->
+            <div class="event-redirect-box">
+
+                <h2>Event Mendatang & Pengumuman</h2>
+
+                <p>
+                    Informasi acara dan perlombaan desa.
+                </p>
+
+                <!-- Tombol menuju halaman event -->
+                <a href="event.html" class="btn-event">
+
+                    Lihat Kalender Event →
+
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer website -->
+    <footer> 
+
+        <p>
+            &copy; 2026 Pemerintah & Panitia Kelurahan Senden.
+        </p>
+
+    </footer>
+
+    <!-- Menghubungkan file JavaScript -->
+    <script src="script.js"></script> 
+
+</body>
+</html>

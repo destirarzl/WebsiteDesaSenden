@@ -1,0 +1,353 @@
+<!DOCTYPE html> <!-- Menentukan tipe dokumen HTML5 -->
+
+<html lang="id"> <!-- Bahasa website Indonesia -->
+
+<head> <!-- Bagian kepala website -->
+
+    <meta charset="UTF-8"> <!-- Agar karakter terbaca normal -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Membuat website responsive -->
+
+    <title>Kategori Jalan Sehat - Desa Senden</title>
+    <!-- Judul halaman -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Menghubungkan file CSS -->
+
+    <style>
+
+        /* Mengatur body website */
+        body {
+
+            background: #ffffff;
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+
+        }
+
+        /* Section judul utama */
+        .main-title-section {
+
+            text-align: center;
+            margin: 50px auto 20px auto;
+            max-width: 800px;
+
+        }
+
+        /* Judul utama */
+        .main-title-section h1 {
+
+            font-size: 2.5rem;
+            color: #0b2e13;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+
+        }
+
+        /* Garis dekorasi */
+        .title-line {
+
+            width: 80px;
+            height: 4px;
+            background-color: #28a745;
+            margin: 0 auto 20px auto;
+            border-radius: 2px;
+
+        }
+
+        /* Sub judul */
+        .subtitle {
+
+            color: #4a5568;
+            font-size: 1.1rem;
+            line-height: 1.6;
+
+        }
+
+        /* Grid pembungkus card kegiatan */
+        .rangkaian-grid {
+
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: 40px auto 60px auto;
+            padding: 0 20px;
+
+        }
+
+        /* Card kegiatan */
+        .kegiatan-card {
+
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-top: 5px solid #008000;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+
+        }
+
+        /* Efek hover card */
+        .kegiatan-card:hover {
+
+            transform: translateY(-5px);
+
+        }
+
+        /* Judul kegiatan */
+        .kegiatan-card h3 {
+
+            color: #004d00;
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 1.35rem;
+
+        }
+
+        /* Informasi waktu dan lokasi */
+        .meta-info {
+
+            font-size: 0.9rem;
+            color: #718096;
+            margin-bottom: 15px;
+            border-bottom: 1px dashed #e2e8f0;
+            padding-bottom: 10px;
+
+        }
+
+        /* Tulisan strong */
+        .meta-info strong {
+
+            color: #2d3748;
+
+        }
+
+        /* Deskripsi kegiatan */
+        .kegiatan-card p {
+
+            color: #4a5568;
+            line-height: 1.5;
+            font-size: 0.95rem;
+            margin: 0;
+
+        }
+
+    </style>
+
+</head>
+
+<body> <!-- Isi website -->
+
+    <!-- Navbar/menu navigasi -->
+    <nav id="navbar">
+
+        <!-- Menu home -->
+        <a href="index.html">
+            Home
+        </a>
+
+        <!-- Menu kategori lomba -->
+        <a href="kategori.html">
+            Kategori Lomba
+        </a>
+
+        <!-- Menu jalan sehat -->
+        <a href="jalan-sehat.html" class="active">
+            Kategori Jalan Sehat
+        </a>
+
+        <!-- Menu galeri -->
+        <a href="galeri.html">
+            Galeri Foto
+        </a>
+
+        <!-- Menu unduhan -->
+        <a href="unduhan.html">
+            Unduhan
+        </a>
+
+        <!-- Menu kontak -->
+        <a href="kontak.html">
+            Info Panitia
+        </a>
+
+    </nav>
+
+    <!-- Section judul utama -->
+    <section class="main-title-section">
+
+        <!-- Judul halaman -->
+        <h1>Kegiatan Jalan Sehat</h1>
+
+        <!-- Garis dekorasi -->
+        <div class="title-line"></div>
+
+        <!-- Penjelasan halaman -->
+        <p class="subtitle">
+
+            Berikut detail kegiatan jalan sehat
+            Desa Senden.
+
+        </p>
+
+    </section>
+
+    <!-- Container isi kegiatan -->
+    <section class="container">
+
+        <!-- Grid card kegiatan -->
+        <div class="rangkaian-grid">
+
+            <!-- Card kegiatan registrasi -->
+            <div class="kegiatan-card">
+
+                <!-- Judul kegiatan -->
+                <h3>
+                    Berkumpul & Registrasi
+                </h3>
+
+                <!-- Informasi kegiatan -->
+                <div class="meta-info">
+
+                    <strong>Waktu:</strong>
+                    07.00 - 07.30 WIB
+
+                    <br>
+
+                    <strong>Lokasi:</strong>
+                    Per 4 makam
+
+                </div>
+
+                <!-- Penjelasan kegiatan -->
+                <p>
+
+                    Peserta melakukan registrasi
+                    dan pembagian nomor undian.
+
+                </p>
+
+            </div>
+
+            <!-- Card pembukaan -->
+            <div class="kegiatan-card">
+
+                <!-- Judul -->
+                <h3>
+                    Pembukaan & Sambutan
+                </h3>
+
+                <!-- Informasi -->
+                <div class="meta-info">
+
+                    <strong>Waktu:</strong>
+                    08.00 - 08.30 WIB
+
+                    <br>
+
+                    <strong>Koordinator:</strong>
+                    Ketua Panitia & Kepala Desa
+
+                </div>
+
+                <!-- Penjelasan -->
+                <p>
+
+                    Sambutan pembukaan kegiatan
+                    jalan sehat Desa Senden.
+
+                </p>
+
+            </div>
+
+            <!-- Card pelaksanaan -->
+            <div class="kegiatan-card">
+
+                <!-- Judul -->
+                <h3>
+                    Pelaksanaan Jalan Sehat
+                </h3>
+
+                <!-- Informasi -->
+                <div class="meta-info">
+
+                    <strong>Rute:</strong>
+                    Mengelilingi Desa Senden
+
+                    <br>
+
+                    <strong>Fasilitas:</strong>
+                    Air minum panitia
+
+                </div>
+
+                <!-- Penjelasan -->
+                <p>
+
+                    Peserta berjalan bersama
+                    mengelilingi desa.
+
+                </p>
+
+            </div>
+
+            <!-- Card hiburan -->
+            <div class="kegiatan-card">
+
+                <!-- Judul -->
+                <h3>
+                    Hiburan & Doorprize
+                </h3>
+
+                <!-- Informasi -->
+                <div class="meta-info">
+
+                    <strong>Waktu:</strong>
+                    10.00 - Selesai
+
+                    <br>
+
+                    <strong>Lokasi:</strong>
+                    Panggung Utama
+
+                </div>
+
+                <!-- Penjelasan -->
+                <p>
+
+                    Pembagian hadiah dan hiburan
+                    untuk warga.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+
+            &copy; 2026 Pemerintah & Panitia
+            Kelurahan Senden.
+
+            All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+    <!-- Menghubungkan file JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

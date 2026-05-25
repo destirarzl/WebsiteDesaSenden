@@ -1,0 +1,222 @@
+<!DOCTYPE html> <!-- Menentukan dokumen HTML5 -->
+
+<html lang="id"> <!-- Bahasa website menggunakan Indonesia -->
+
+<head> <!-- Bagian kepala website -->
+
+    <meta charset="UTF-8"> <!-- Agar karakter terbaca normal -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Membuat tampilan responsive -->
+
+    <title>Daftar Perlombaan Anak - Senden</title>
+    <!-- Judul halaman website -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Menghubungkan file CSS -->
+
+</head>
+
+<body> <!-- Isi website -->
+
+    <!-- Navbar/menu navigasi -->
+    <nav id="navbar">
+
+        <!-- Menu Home -->
+        <a href="index.html">Home</a>
+
+        <!-- Menu kategori lomba -->
+        <a href="kategori.html" class="active">
+            Kategori Lomba
+        </a>
+
+        <!-- Menu jalan sehat -->
+        <a href="jalan-sehat.html">
+            Kategori Jalan Sehat
+        </a>
+
+        <!-- Menu galeri -->
+        <a href="galeri.html">
+            Galeri Foto
+        </a>
+
+        <!-- Menu unduhan -->
+        <a href="unduhan.html">
+            Unduhan
+        </a>
+
+        <!-- Menu kontak -->
+        <a href="kontak.html">
+            Info Panitia
+        </a>
+
+    </nav>
+
+    <!-- Section utama -->
+    <section class="page-section">
+
+        <div class="container">
+
+            <!-- Judul halaman -->
+            <h2>Daftar Perlombaan Anak</h2>
+
+            <!-- Garis dekorasi -->
+            <div class="line"></div>
+
+            <!-- Penjelasan isi halaman -->
+            <p class="lead">
+
+                Berikut adalah detail perlombaan agustusan
+                anak-anak Kelurahan Senden.
+
+            </p>
+
+            <!-- Tempat tombol filter -->
+            <div class="filter-container">
+
+                <!-- Tombol semua kategori -->
+                <button 
+                class="filter-btn btn-active"
+                onclick="filterLomba('semua')">
+
+                    Semua Usia
+
+                </button>
+
+                <!-- Tombol kategori TK -->
+                <button 
+                class="filter-btn"
+                onclick="filterLomba('tk')">
+
+                    Khusus TK
+
+                </button>
+
+                <!-- Tombol kategori SD kecil -->
+                <button 
+                class="filter-btn"
+                onclick="filterLomba('sd-kecil')">
+
+                    SD Kelas 1-3
+
+                </button>
+
+                <!-- Tombol kategori SD besar -->
+                <button 
+                class="filter-btn"
+                onclick="filterLomba('sd-besar')">
+
+                    SD Kelas 4-6
+
+                </button>
+
+            </div>
+
+            <!-- Tempat semua card lomba -->
+            <div class="profil-cards">
+
+                <!-- Card lomba pertama -->
+                <div class="card tk sd-kecil">
+
+                    <!-- Judul lomba -->
+                    <h3>Memasukkan Sedotan ke Botol</h3>
+
+                    <!-- Informasi peserta -->
+                    <div 
+                    style="margin: 10px 0; font-size: 0.9rem; color: #888;">
+
+                        <strong>Peserta:</strong>
+
+                        Kategori TK & SD Kelas 1-3
+
+                    </div>
+
+                    <!-- Penjelasan lomba -->
+                    <p>
+
+                        Lomba melatih kesabaran dan fokus.
+                        Anak-anak harus membawa sedotan lalu
+                        memasukkannya ke dalam botol.
+
+                    </p>
+
+                </div>
+
+                <!-- Card lomba kedua -->
+                <div class="card sd-kecil sd-besar">
+
+                    <!-- Judul lomba -->
+                    <h3>Menumpuk Kaleng</h3>
+
+                    <!-- Informasi peserta -->
+                    <div 
+                    style="margin: 10px 0; font-size: 0.9rem; color: #888;">
+
+                        <strong>Peserta:</strong>
+
+                        Kategori SD Kelas 1-6
+
+                    </div>
+
+                    <!-- Penjelasan lomba -->
+                    <p>
+
+                        Lomba menyusun kaleng menjadi piramida
+                        lalu merobohkannya kembali.
+
+                    </p>
+
+                </div>
+
+                <!-- Card lomba ketiga -->
+                <div class="card tk">
+
+                    <!-- Judul lomba -->
+                    <h3>Lomba Mewarnai</h3>
+
+                    <!-- Informasi peserta -->
+                    <div 
+                    style="margin: 10px 0; font-size: 0.9rem; color: #888;">
+
+                        <strong>Peserta:</strong>
+
+                        Kategori Khusus TK
+
+                    </div>
+
+                    <!-- Penjelasan lomba -->
+                    <p>
+
+                        Lomba kreativitas anak dengan tema
+                        Kemerdekaan Indonesia.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer website -->
+    <footer>
+
+        <p>
+
+            &copy; 2026 Panitia Semarak Agustus
+            Kelurahan Senden.
+
+            All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+    <!-- Menghubungkan JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
